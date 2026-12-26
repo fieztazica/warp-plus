@@ -1,3 +1,5 @@
-#! /usr/bin/env bun
+#!/usr/bin/env node
 
-import "./commands.ts";
+import { run } from './commands.js';
+
+run(process.argv.slice(2), (code) => process.exit(code));

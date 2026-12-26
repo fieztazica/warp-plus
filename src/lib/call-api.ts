@@ -1,4 +1,4 @@
-import { digitString, genString } from './utils';
+import { digitString, genString } from './utils.js';
 
 const host = 'api.cloudflareclient.com'
 const cloudFlareApiBaseUrl = new URL(`https://${host}`);
